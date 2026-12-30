@@ -19,7 +19,7 @@ Screenshots: the app in a phone-sized window, taken with Playwright on 30 Dec 20
 ## Try it
 
 - Web: https://mastertasker.expo.app/ (sign up with email and password)
-- Android: [questify.apk, latest release](https://github.com/vassiljevnikita-sudo/questify-releases/releases/latest/download/questify.apk) (version 2.0.2, about 93 MB)
+- Android: [questify.apk, latest release](https://github.com/vassiljevnikita-sudo/questify-releases/releases/latest/download/questify.apk) (version 2.0.3, about 93 MB)
 - Landing page: https://mastertasker.expo.app/willkommen/
 
 ## My role
@@ -64,6 +64,7 @@ sha256sum questify.apk   # compare with the line in SHA256SUMS on the release pa
 
 | Version | Date | Notes |
 | --- | --- | --- |
+| [2.0.3](https://github.com/vassiljevnikita-sudo/questify-releases/releases/tag/v2.0.3) | 30 Dec 2026 | Many tasks ticked off in a row are sent together, far less data, completing a project always pays its full bonus, translucent widget rows |
 | [2.0.2](https://github.com/vassiljevnikita-sudo/questify-releases/releases/tag/v2.0.2) | 30 Dec 2026 | Taps show their result at once, far fewer requests, archived quests and projects can be restored |
 | [2.0.1](https://github.com/vassiljevnikita-sudo/questify-releases/releases/tag/v2.0.1) | 30 Dec 2026 | Fixes for offline changes in two browser tabs, sign-out during a save, and reminders with more than 400 open tasks |
 | [2.0.0](https://github.com/vassiljevnikita-sudo/questify-releases/releases/tag/v2.0.0) | 30 Dec 2026 | Shop and Taler, season pass as a map with 30 tiers, city with friends, shared quests, daily chest, home-screen widget |
