@@ -3,18 +3,23 @@
 Questify is a German to-do app for Android and the web. Finished tasks earn XP, levels and a place on weekly and monthly leaderboards with your friends.
 
 <p>
-  <img src="docs/screenshots/01-start.png" alt="Start screen with level, season progress and the next quests" width="200">
+  <img src="docs/screenshots/01-start.png" alt="Start screen with the next quests, level, Taler and the chest of the day" width="200">
+  <img src="docs/screenshots/03-season-pass.png" alt="Season pass as a map with 30 tiers" width="200">
+  <img src="docs/screenshots/07-shop.png" alt="Shop with items, a chest and Taler prices" width="200">
+  <img src="docs/screenshots/08-city.png" alt="City built together with friends" width="200">
+</p>
+<p>
   <img src="docs/screenshots/02-new-quest.png" alt="Editor for a new quest: type, schedule, project" width="200">
-  <img src="docs/screenshots/03-season-pass.png" alt="Season pass with reward tiers" width="200">
-  <img src="docs/screenshots/04-leaderboard.png" alt="Monthly leaderboard among friends" width="200">
+  <img src="docs/screenshots/04-leaderboard.png" alt="Monthly leaderboard" width="200">
+  <img src="docs/screenshots/09-friends.png" alt="Friends with shared quests and cheers" width="200">
 </p>
 
-Screenshots: the public landing page, mobile viewport, taken with Playwright on 30 Oct 2026. The phone screens show seed data from the app's test fixtures. Mira and her friends are not real users, and visitors cannot use that data.
+Screenshots: the app in a phone-sized window, taken with Playwright on 30 Dec 2026 (version 2.0.0). They show seed data from the app's test fixtures. The people in them are not real users, and visitors cannot use that data.
 
 ## Try it
 
 - Web: https://mastertasker.expo.app/ (sign up with email and password)
-- Android: [questify.apk, latest release](https://github.com/vassiljevnikita-sudo/questify-releases/releases/latest/download/questify.apk) (version 1.1.0, about 102 MB)
+- Android: [questify.apk, latest release](https://github.com/vassiljevnikita-sudo/questify-releases/releases/latest/download/questify.apk) (version 2.0.0, about 93 MB)
 - Landing page: https://mastertasker.expo.app/willkommen/
 
 ## My role
@@ -23,7 +28,7 @@ I'm Nikita Vassiljev ([GitHub](https://github.com/vassiljevnikita-sudo)), the so
 
 ## Tech stack
 
-- TypeScript; two small native Android modules in Kotlin (launcher icon per look, haptic patterns)
+- TypeScript; small native Android modules in Kotlin (widget, Quick Settings tile, launcher icon per look, haptics and more)
 - React Native and Expo with Expo Router; React Native Web for the web build
 - TanStack Query for server state, Reanimated for animation
 - Supabase (Postgres, Auth)
@@ -47,7 +52,7 @@ Exact versions of every dependency are in [docs/ARCHITECTURE.md](docs/ARCHITECTU
 2. Open the downloaded `questify.apk`. Android asks whether the browser (or file manager) may install apps. Allow it for this install.
 3. Tap Install, open Questify and sign in or create an account.
 
-To update, install the newer APK over the old one. Your quests and progress are stored on the server, so nothing is lost.
+To update, use the offer in the app (since 1.2.0) or install the newer APK over the old one. Your quests and progress are stored on the server, so nothing is lost.
 
 Release 1.1.0 and later have a `SHA256SUMS` file; 1.0.0 has only the APK. To check a download on a computer:
 
@@ -59,6 +64,8 @@ sha256sum questify.apk   # compare with the line in SHA256SUMS on the release pa
 
 | Version | Date | Notes |
 | --- | --- | --- |
+| [2.0.0](https://github.com/vassiljevnikita-sudo/questify-releases/releases/tag/v2.0.0) | 30 Dec 2026 | Shop and Taler, season pass as a map with 30 tiers, city with friends, shared quests, daily chest, home-screen widget |
+| [1.2.0](https://github.com/vassiljevnikita-sudo/questify-releases/releases/tag/v1.2.0) | 20 Nov 2026 | Reminders on Android, updates inside the app, kept drafts |
 | [1.1.0](https://github.com/vassiljevnikita-sudo/questify-releases/releases/tag/v1.1.0) | 19 Oct 2026 | Expo SDK 57, four looks, collection and cosmetics, reusable friend invites |
 | [1.0.0](https://github.com/vassiljevnikita-sudo/questify-releases/releases/tag/v1.0.0) | 19 Oct 2026 | First public Android build |
 
