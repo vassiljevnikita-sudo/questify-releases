@@ -1,6 +1,6 @@
-# Questify
+# Quest Engine
 
-Questify is a German to-do app for Android and the web. Finished tasks earn XP, levels and a place on weekly and monthly leaderboards with your friends.
+Quest Engine (called Questify until version 2.0.3) is a German to-do app for Android and the web. Finished tasks earn XP, levels and a place on weekly and monthly leaderboards with your friends.
 
 <p>
   <img src="docs/screenshots/01-start.png" alt="Start screen with the next quests, level, Taler and the chest of the day" width="200">
@@ -14,12 +14,12 @@ Questify is a German to-do app for Android and the web. Finished tasks earn XP, 
   <img src="docs/screenshots/09-friends.png" alt="Friends with shared quests and cheers" width="200">
 </p>
 
-Screenshots: the app in a phone-sized window, taken with Playwright on 30 Dec 2026 (version 2.0.0). They show seed data from the app's test fixtures. The people in them are not real users, and visitors cannot use that data.
+Screenshots: the app in a phone-sized window, taken with Playwright on 30 Dec 2026 (version 2.0.0, before the new name). They show seed data from the app's test fixtures. The people in them are not real users, and visitors cannot use that data.
 
 ## Try it
 
 - Web: https://mastertasker.expo.app/ (sign up with email and password)
-- Android: [questify.apk, latest release](https://github.com/vassiljevnikita-sudo/questify-releases/releases/latest/download/questify.apk) (version 2.0.3, about 93 MB)
+- Android: [questify.apk, latest release](https://github.com/vassiljevnikita-sudo/questify-releases/releases/latest/download/questify.apk) (version 2.1.0, about 93 MB)
 - Landing page: https://mastertasker.expo.app/willkommen/
 
 ## My role
@@ -50,7 +50,7 @@ Exact versions of every dependency are in [docs/ARCHITECTURE.md](docs/ARCHITECTU
 
 1. Open the [APK link](https://github.com/vassiljevnikita-sudo/questify-releases/releases/latest/download/questify.apk) on your Android phone.
 2. Open the downloaded `questify.apk`. Android asks whether the browser (or file manager) may install apps. Allow it for this install.
-3. Tap Install, open Questify and sign in or create an account.
+3. Tap Install, open Quest Engine and sign in or create an account.
 
 To update, use the offer in the app (since 1.2.0) or install the newer APK over the old one. Your quests and progress are stored on the server, so nothing is lost.
 
@@ -64,6 +64,7 @@ sha256sum questify.apk   # compare with the line in SHA256SUMS on the release pa
 
 | Version | Date | Notes |
 | --- | --- | --- |
+| [2.1.0](https://github.com/vassiljevnikita-sudo/questify-releases/releases/tag/v2.1.0) | 31 Dec 2026 | New name Quest Engine and a locomotive icon in every look, a train in the city, projects can be completed from their list |
 | [2.0.3](https://github.com/vassiljevnikita-sudo/questify-releases/releases/tag/v2.0.3) | 30 Dec 2026 | Many tasks ticked off in a row are sent together, far less data, completing a project always pays its full bonus, translucent widget rows |
 | [2.0.2](https://github.com/vassiljevnikita-sudo/questify-releases/releases/tag/v2.0.2) | 30 Dec 2026 | Taps show their result at once, far fewer requests, archived quests and projects can be restored |
 | [2.0.1](https://github.com/vassiljevnikita-sudo/questify-releases/releases/tag/v2.0.1) | 30 Dec 2026 | Fixes for offline changes in two browser tabs, sign-out during a save, and reminders with more than 400 open tasks |
