@@ -19,7 +19,7 @@ Screenshots: the app in a phone-sized window, taken with Playwright on 30 Dec 20
 ## Try it
 
 - Web: https://mastertasker.expo.app/ (sign up with email and password)
-- Android: [questify.apk, latest release](https://github.com/vassiljevnikita-sudo/questify-releases/releases/latest/download/questify.apk) (version 2.1.1, about 93 MB)
+- Android: [questify.apk, latest release](https://github.com/vassiljevnikita-sudo/questify-releases/releases/latest/download/questify.apk) (version 2.1.2, about 94 MB)
 - Landing page: https://mastertasker.expo.app/willkommen/
 
 ## My role
@@ -64,6 +64,7 @@ sha256sum questify.apk   # compare with the line in SHA256SUMS on the release pa
 
 | Version | Date | Notes |
 | --- | --- | --- |
+| [2.1.2](https://github.com/vassiljevnikita-sudo/questify-releases/releases/tag/v2.1.2) | 2 Jan 2027 | The city has one close view, the completion message lost its half filled bar |
 | [2.1.1](https://github.com/vassiljevnikita-sudo/questify-releases/releases/tag/v2.1.1) | 1 Jan 2027 | Hall of fame after each month, the project bonus comes at completion, the city train no longer jumps, less battery use |
 | [2.1.0](https://github.com/vassiljevnikita-sudo/questify-releases/releases/tag/v2.1.0) | 31 Dec 2026 | New name Quest Engine and a locomotive icon in every look, a train in the city, projects can be completed from their list |
 | [2.0.3](https://github.com/vassiljevnikita-sudo/questify-releases/releases/tag/v2.0.3) | 30 Dec 2026 | Many tasks ticked off in a row are sent together, far less data, completing a project always pays its full bonus, translucent widget rows |
